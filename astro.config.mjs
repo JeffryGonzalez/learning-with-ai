@@ -6,7 +6,7 @@ import starlight from '@astrojs/starlight';
 export default defineConfig({
 	integrations: [
 		starlight({
-			title: 'Learning with AI',
+			title: 'Learning with AI an LLMs',
 			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/jeffrygonzalez/learning-with-ai' }],
 			sidebar: [
 				{
