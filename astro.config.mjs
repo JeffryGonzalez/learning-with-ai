@@ -6,8 +6,8 @@ import starlight from '@astrojs/starlight';
 export default defineConfig({
 	integrations: [
 		starlight({
-			title: 'My Docs',
-			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/withastro/starlight' }],
+			title: 'Learning with AI',
+			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/jeffrygonzalez/learning-with-ai' }],
 			sidebar: [
 				{
 					label: 'Guides',
@@ -20,6 +20,10 @@ export default defineConfig({
 					label: 'Reference',
 					items: [{ autogenerate: { directory: 'reference' } }],
 				},
+				{
+					label: 'Labs',
+					items: [{autogenerate: { directory: 'labs'}}]
+				}
 			],
 		}),
 	],
